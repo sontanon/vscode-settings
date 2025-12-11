@@ -1,0 +1,238 @@
+{
+  "workbench.colorTheme": "Catppuccin Mocha",
+  "catppuccin.accentColor": "sapphire",
+  "workbench.colorCustomizations": {
+    "statusBar.background": "#005f5f",
+    "statusBar.noFolderBackground": "#005f5f",
+    "statusBar.debuggingBackground": "#005f5f",
+    "statusBar.foreground": "#ffffff",
+    "statusBar.debuggingForeground": "#ffffff"
+  },
+  "editor.renderWhitespace": "none",
+  "workbench.startupEditor": "none",
+  "workbench.editor.empty.hint": "hidden",
+  "window.customTitleBarVisibility": "windowed",
+  "editor.fontFamily": "'FiraCode Nerd Font', 'Droid Sans Mono', 'monospace', monospace",
+  "editor.fontSize": 16,
+  "editor.fontWeight": "400",
+  "editor.lineHeight": 20,
+  "terminal.integrated.fontFamily": "'FiraCode Nerd Font', 'Droid Sans Mono', 'monospace', 'monospace'",
+  "terminal.integrated.fontSize": 16,
+  "terminal.integrated.gpuAcceleration": "auto",
+  "terminal.integrated.enableMultiLinePasteWarning": "never",
+  "editor.formatOnSave": true,
+  "editor.codeLens": false,
+  "breadcrumbs.enabled": false,
+  "editor.inlayHints.enabled": "on",
+  "workbench.editor.limit.enabled": true,
+  "python.languageServer": "None",
+  "python.pyrefly.disableLanguageServices": false,
+  "python.pyrefly.displayTypeErrors": "force-on",
+  "python.analysis.importFormat": "relative",
+  "python.analysis.languageServerMode": "light",
+  "python.analysis.inlayHints.functionReturnTypes": true,
+  "python.analysis.inlayHints.variableTypes": true,
+  "python.analysis.typeEvaluation.deprecateTypingAliases": true,
+  "python.terminal.activateEnvironment": false,
+  "[python]": {
+    "editor.defaultFormatter": "charliermarsh.ruff"
+  },
+  "ruff.organizeImports": true,
+  "ruff.nativeServer": "on",
+  "go.toolsManagement.autoUpdate": true,
+  "go.inlayHints.compositeLiteralFields": true,
+  "go.inlayHints.constantValues": true,
+  "go.lintTool": "golangci-lint-v2",
+  "git.autofetch": true,
+  "git.confirmSync": false,
+  "git.suggestSmartCommit": false,
+  "github.copilot.nextEditSuggestions.enabled": true,
+  "vim.easymotion": true,
+  "vim.useSystemClipboard": true,
+  "vim.leader": "<space>",
+  "vim.useCtrlKeys": true,
+  "vim.hlsearch": true,
+  "vim.incsearch": true,
+  "vim.ignorecase": true,
+  "vim.smartcase": true,
+  "vim.statusBarColorControl": true,
+  "extensions.experimental.affinity": {
+    "vscodevim.vim": 1
+  },
+  "vim.handleKeys": {
+    "<C-a>": false,
+    "<C-f>": false,
+    "<C-z>": false,
+    "<C-x>": false
+  },
+  "vim.insertModeKeyBindings": [
+    {
+      "after": ["<Esc>"],
+      "before": ["j", "j"]
+    }
+  ],
+  "vim.normalModeKeyBindingsNonRecursive": [
+    {
+      "commands": ["vspacecode.space"],
+      "before": ["<space>"]
+    },
+    {
+      "commands": [
+        "vspacecode.space",
+        {
+          "command": "whichkey.triggerKey",
+          "args": "m"
+        }
+      ],
+      "before": [","]
+    },
+    {
+      "commands": ["workbench.action.quickOpen"],
+      "before": ["<leader>", "s", "f"]
+    },
+    {
+      "commands": ["workbench.action.findInFiles"],
+      "before": ["<leader>", "f", "f"]
+    },
+    {
+      "commands": ["workbench.action.quickOpen"],
+      "before": ["<leader>", "f", "f"]
+    },
+    {
+      "commands": ["workbench.action.openRecent"],
+      "before": ["<leader>", "f", "r"]
+    },
+    {
+      "commands": ["workbench.action.terminal.toggleTerminal"],
+      "before": ["<leader>", "t", "t"]
+    },
+    {
+      "commands": ["workbench.panel.chat.view.copilot.focus"],
+      "before": ["<leader>", "c", "c"]
+    },
+    {
+      "commands": ["workbench.action.focusActiveEditorGroup"],
+      "before": ["<leader>", "e", "e"]
+    },
+    {
+      "commands": ["workbench.action.nextEditor"],
+      "before": ["<leader>", "b", "n"]
+    },
+    {
+      "commands": ["workbench.action.previousEditor"],
+      "before": ["<leader>", "b", "p"]
+    },
+    {
+      "commands": ["workbench.action.editor.nextChange"],
+      "before": ["<leader>", "]", "c"]
+    },
+    {
+      "commands": ["workbench.action.editor.previousChange"],
+      "before": ["<leader>", "[", "c"]
+    },
+    {
+      "commands": ["editor.action.marker.nextInFiles"],
+      "before": ["<leader>", "]", "d"]
+    },
+    {
+      "commands": ["editor.action.marker.prevInFiles"],
+      "before": ["<leader>", "[", "d"]
+    },
+    {
+      "commands": ["editor.action.showHover"],
+      "before": ["g", "h"]
+    },
+    {
+      "commands": ["editor.action.rename"],
+      "before": ["g", "r", "n"],
+      "when": "editorTextFocus && !editorReadonly"
+    },
+    {
+      "commands": ["editor.action.quickFix"],
+      "before": ["g", "r", "a"],
+      "when": "editorTextFocus && !editorReadonly"
+    },
+    {
+      "commands": ["editor.action.goToReferences"],
+      "before": ["g", "r", "r"],
+      "when": "editorTextFocus"
+    },
+    {
+      "commands": ["editor.action.goToImplementation"],
+      "before": ["g", "r", "i"],
+      "when": "editorTextFocus"
+    },
+    {
+      "commands": ["editor.action.revealDefinition"],
+      "before": ["g", "r", "d"],
+      "when": "editorTextFocus"
+    },
+    {
+      "commands": ["editor.action.revealDeclaration"],
+      "before": ["g", "r", "D"],
+      "when": "editorTextFocus"
+    },
+    {
+      "commands": ["editor.action.goToTypeDefinition"],
+      "before": ["g", "r", "t"],
+      "when": "editorTextFocus"
+    },
+    {
+      "commands": ["workbench.action.gotoSymbol"],
+      "before": ["g", "O"],
+      "when": "editorTextFocus"
+    },
+    {
+      "commands": ["workbench.action.showAllSymbols"],
+      "before": ["g", "W"],
+      "when": "editorTextFocus"
+    },
+    {
+      "commands": ["editor.action.showHover"],
+      "before": ["shift+k"],
+      "when": "editorTextFocus"
+    }
+  ],
+  "vim.visualModeKeyBindingsNonRecursive": [
+    {
+      "commands": ["vspacecode.space"],
+      "before": ["<space>"]
+    },
+    {
+      "commands": [
+        "vspacecode.space",
+        {
+          "command": "whichkey.triggerKey",
+          "args": "m"
+        }
+      ],
+      "before": [","]
+    },
+    {
+      "commands": ["editor.action.indentLines"],
+      "before": [">"]
+    },
+    {
+      "commands": ["editor.action.outdentLines"],
+      "before": ["<"]
+    },
+    {
+      "commands": ["workbench.panel.chat.view.copilot.focus"],
+      "before": ["<leader>", "c", "c"]
+    }
+  ],
+  "debug.console.fontSize": 16,
+  "scm.inputFontSize": 16,
+  "chat.editor.fontSize": 16,
+  "chat.fontSize": 16,
+  "markdown.preview.fontSize": 16,
+  "extensions.ignoreRecommendations": true,
+  "editor.wordWrap": "on",
+  "chat.editor.wordWrap": "on",
+  "jupyter.askForKernelRestart": false,
+  "ty.experimental.rename": true,
+  "ty.experimental.autoImport": true,
+  "github.copilot.chat.notebook.enhancedNextEditSuggestions.enabled": true,
+  "python.pyrefly.disabledLanguageServices": {},
+  "explorer.confirmDelete": false
+}
